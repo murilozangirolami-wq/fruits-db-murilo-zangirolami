@@ -1,0 +1,1205 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+    <version>1.1</version>
+    <!--Coordenadas relativas às imagens orientadas por EXIF. Origem no canto superior esquerdo.-->
+    <image id="0" name="apple/0-01-V1-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1771" ytl="1264" xbr="3748" ybr="3174" z_order="0" />
+    </image>
+    <image id="1" name="apple/0-01-V1-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2066" ytl="1024" xbr="3960" ybr="2908" z_order="0" />
+    </image>
+    <image id="2" name="apple/0-01-V2-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1938" ytl="929" xbr="3910" ybr="2812" z_order="0" />
+    </image>
+    <image id="3" name="apple/0-01-V2-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2016" ytl="1230" xbr="3926" ybr="3063" z_order="0" />
+    </image>
+    <image id="4" name="apple/0-02-V1-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1943" ytl="1253" xbr="4021" ybr="3224" z_order="0" />
+    </image>
+    <image id="5" name="apple/0-02-V1-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2116" ytl="968" xbr="4288" ybr="2968" z_order="0" />
+    </image>
+    <image id="6" name="apple/0-02-V2-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2021" ytl="1342" xbr="4132" ybr="3163" z_order="0" />
+    </image>
+    <image id="7" name="apple/0-02-V2-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1910" ytl="1136" xbr="3993" ybr="3392" z_order="0" />
+    </image>
+    <image id="8" name="apple/0-03-V1-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1921" ytl="1258" xbr="4122" ybr="3314" z_order="0" />
+    </image>
+    <image id="9" name="apple/0-03-V1-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1977" ytl="1108" xbr="4132" ybr="3208" z_order="0" />
+    </image>
+    <image id="10" name="apple/0-03-V2-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1977" ytl="1403" xbr="4116" ybr="3470" z_order="0" />
+    </image>
+    <image id="11" name="apple/0-03-V2-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1938" ytl="1241" xbr="4116" ybr="3247" z_order="0" />
+    </image>
+    <image id="12" name="apple/0-04-V1-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2155" ytl="1319" xbr="4072" ybr="3236" z_order="0" />
+    </image>
+    <image id="13" name="apple/0-04-V1-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1899" ytl="1102" xbr="3988" ybr="3146" z_order="0" />
+    </image>
+    <image id="14" name="apple/0-04-V2-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2071" ytl="1269" xbr="4010" ybr="3146" z_order="0" />
+    </image>
+    <image id="15" name="apple/0-04-V2-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1754" ytl="1074" xbr="3882" ybr="2890" z_order="0" />
+    </image>
+    <image id="16" name="apple/0-05-V1-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1873" ytl="1065" xbr="3912" ybr="3121" z_order="0" />
+    </image>
+    <image id="17" name="apple/0-05-V1-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2222" ytl="1058" xbr="4132" ybr="3069" z_order="0" />
+    </image>
+    <image id="18" name="apple/0-05-V2-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1993" ytl="1152" xbr="4105" ybr="3392" z_order="0" />
+    </image>
+    <image id="19" name="apple/0-05-V2-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2283" ytl="1225" xbr="4266" ybr="3174" z_order="0" />
+    </image>
+    <image id="20" name="apple/0-06-V1-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2180" ytl="1225" xbr="4242" ybr="3204" z_order="0" />
+    </image>
+    <image id="21" name="apple/0-06-V1-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1895" ytl="879" xbr="3911" ybr="2896" z_order="0" />
+    </image>
+    <image id="22" name="apple/0-06-V2-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2052" ytl="924" xbr="4024" ybr="2790" z_order="0" />
+    </image>
+    <image id="23" name="apple/0-06-V2-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2083" ytl="1082" xbr="4099" ybr="3024" z_order="0" />
+    </image>
+    <image id="24" name="apple/0-07-V1-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2052" ytl="1285" xbr="4106" ybr="3227" z_order="0" />
+    </image>
+    <image id="25" name="apple/0-07-V1-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1586" ytl="864" xbr="3881" ybr="3001" z_order="0" />
+    </image>
+    <image id="26" name="apple/0-07-V2-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1902" ytl="1240" xbr="4069" ybr="3091" z_order="0" />
+    </image>
+    <image id="27" name="apple/0-07-V2-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1925" ytl="1030" xbr="4084" ybr="3369" z_order="0" />
+    </image>
+    <image id="28" name="apple/0-08-V1-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1829" ytl="1228" xbr="4076" ybr="3354" z_order="0" />
+    </image>
+    <image id="29" name="apple/0-08-V1-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1819" ytl="1060" xbr="4016" ybr="3196" z_order="0" />
+    </image>
+    <image id="30" name="apple/0-08-V2-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1850" ytl="1408" xbr="4144" ybr="3572" z_order="0" />
+    </image>
+    <image id="31" name="apple/0-08-V2-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1842" ytl="1263" xbr="4189" ybr="3392" z_order="0" />
+    </image>
+    <image id="32" name="apple/0-09-V1-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1992" ytl="1233" xbr="3933" ybr="3181" z_order="0" />
+    </image>
+    <image id="33" name="apple/0-09-V1-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1977" ytl="1105" xbr="4076" ybr="3166" z_order="0" />
+    </image>
+    <image id="34" name="apple/0-09-V2-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1962" ytl="1248" xbr="3881" ybr="3151" z_order="0" />
+    </image>
+    <image id="35" name="apple/0-09-V2-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2090" ytl="1067" xbr="4234" ybr="2911" z_order="0" />
+    </image>
+    <image id="36" name="apple/0-10-V1-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="2128" ytl="970" xbr="4189" ybr="3076" z_order="0" />
+    </image>
+    <image id="37" name="apple/0-10-V1-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1699" ytl="1022" xbr="3738" ybr="3136" z_order="0" />
+    </image>
+    <image id="38" name="apple/0-10-V2-B.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1925" ytl="1188" xbr="4144" ybr="3557" z_order="0" />
+    </image>
+    <image id="39" name="apple/0-10-V2-W.png" width="6016" height="4512">
+        <box label="apple" occluded="0" xtl="1579" ytl="1195" xbr="3663" ybr="3234" z_order="0" />
+    </image>
+    <image id="40" name="banana/1-01-V1-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="439" ytl="1286" xbr="4500" ybr="3893" z_order="0" />
+    </image>
+    <image id="41" name="banana/1-01-V1-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1381" ytl="757" xbr="5537" ybr="3097" z_order="0" />
+    </image>
+    <image id="42" name="banana/1-01-V2-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="907" ytl="10" xbr="4801" ybr="2890" z_order="0" />
+    </image>
+    <image id="43" name="banana/1-01-V2-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1269" ytl="991" xbr="4645" ybr="4294" z_order="0" />
+    </image>
+    <image id="44" name="banana/1-02-V1-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1208" ytl="439" xbr="5487" ybr="3197" z_order="0" />
+    </image>
+    <image id="45" name="banana/1-02-V1-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1377" ytl="1160" xbr="5544" ybr="3789" z_order="0" />
+    </image>
+    <image id="46" name="banana/1-02-V2-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1208" ytl="1163" xbr="5108" ybr="4210" z_order="0" />
+    </image>
+    <image id="47" name="banana/1-02-V2-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="846" ytl="1074" xbr="5113" ybr="3231" z_order="0" />
+    </image>
+    <image id="48" name="banana/1-03-V1-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="957" ytl="1052" xbr="5214" ybr="3676" z_order="0" />
+    </image>
+    <image id="49" name="banana/1-03-V1-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="857" ytl="1609" xbr="5386" ybr="3877" z_order="0" />
+    </image>
+    <image id="50" name="banana/1-03-V2-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="818" ytl="1280" xbr="5214" ybr="3442" z_order="0" />
+    </image>
+    <image id="51" name="banana/1-03-V2-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="768" ytl="863" xbr="4356" ybr="4144" z_order="0" />
+    </image>
+    <image id="52" name="banana/1-04-V1-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="579" ytl="829" xbr="5130" ybr="2818" z_order="0" />
+    </image>
+    <image id="53" name="banana/1-04-V1-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1247" ytl="1130" xbr="5242" ybr="3905" z_order="0" />
+    </image>
+    <image id="54" name="banana/1-04-V2-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="879" ytl="1403" xbr="5442" ybr="3348" z_order="0" />
+    </image>
+    <image id="55" name="banana/1-04-V2-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1381" ytl="774" xbr="5748" ybr="3186" z_order="0" />
+    </image>
+    <image id="56" name="banana/1-05-V1-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="907" ytl="1448" xbr="5402" ybr="3330" z_order="0" />
+    </image>
+    <image id="57" name="banana/1-05-V1-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1587" ytl="612" xbr="5748" ybr="3242" z_order="0" />
+    </image>
+    <image id="58" name="banana/1-05-V2-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="2239" ytl="389" xbr="5381" ybr="4261" z_order="0" />
+    </image>
+    <image id="59" name="banana/1-05-V2-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1390" ytl="393" xbr="4994" ybr="3540" z_order="0" />
+    </image>
+    <image id="60" name="banana/1-06-V1-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1383" ytl="1150" xbr="5890" ybr="3738" z_order="0" />
+    </image>
+    <image id="61" name="banana/1-06-V1-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="443" ytl="782" xbr="4746" ybr="3204" z_order="0" />
+    </image>
+    <image id="62" name="banana/1-06-V2-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1308" ytl="47" xbr="5261" ybr="2963" z_order="0" />
+    </image>
+    <image id="63" name="banana/1-06-V2-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1120" ytl="985" xbr="4738" ybr="4385" z_order="0" />
+    </image>
+    <image id="64" name="banana/1-07-V1-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="631" ytl="406" xbr="4904" ybr="3196" z_order="0" />
+    </image>
+    <image id="65" name="banana/1-07-V1-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="263" ytl="992" xbr="4678" ybr="3911" z_order="0" />
+    </image>
+    <image id="66" name="banana/1-07-V2-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="864" ytl="1158" xbr="4783" ybr="4114" z_order="0" />
+    </image>
+    <image id="67" name="banana/1-07-V2-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="797" ytl="1067" xbr="5355" ybr="3212" z_order="0" />
+    </image>
+    <image id="68" name="banana/1-08-V1-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="616" ytl="985" xbr="5159" ybr="3614" z_order="0" />
+    </image>
+    <image id="69" name="banana/1-08-V1-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="564" ytl="1646" xbr="5174" ybr="3964" z_order="0" />
+    </image>
+    <image id="70" name="banana/1-08-V2-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="842" ytl="1269" xbr="5438" ybr="3512" z_order="0" />
+    </image>
+    <image id="71" name="banana/1-08-V2-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1346" ytl="857" xbr="5377" ybr="4332" z_order="0" />
+    </image>
+    <image id="72" name="banana/1-09-V1-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="579" ytl="639" xbr="5430" ybr="2753" z_order="0" />
+    </image>
+    <image id="73" name="banana/1-09-V1-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="661" ytl="1007" xbr="4828" ybr="3948" z_order="0" />
+    </image>
+    <image id="74" name="banana/1-09-V2-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="421" ytl="1383" xbr="5242" ybr="3369" z_order="0" />
+    </image>
+    <image id="75" name="banana/1-09-V2-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="263" ytl="789" xbr="4753" ybr="3249" z_order="0" />
+    </image>
+    <image id="76" name="banana/1-10-V1-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="413" ytl="1496" xbr="5287" ybr="3535" z_order="0" />
+    </image>
+    <image id="77" name="banana/1-10-V1-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="240" ytl="564" xbr="4565" ybr="3249" z_order="0" />
+    </image>
+    <image id="78" name="banana/1-10-V2-B.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="353" ytl="353" xbr="3776" ybr="4400" z_order="0" />
+    </image>
+    <image id="79" name="banana/1-10-V2-W.png" width="6016" height="4512">
+        <box label="banana" occluded="0" xtl="1255" ytl="947" xbr="5076" ybr="4159" z_order="0" />
+    </image>
+    <image id="80" name="grape/2-01-V1-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2684" ytl="1860" xbr="3208" ybr="2372" z_order="0" />
+    </image>
+    <image id="81" name="grape/2-01-V1-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2628" ytl="1598" xbr="3069" ybr="1971" z_order="0" />
+    </image>
+    <image id="82" name="grape/2-01-V2-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2801" ytl="1860" xbr="3130" ybr="2272" z_order="0" />
+    </image>
+    <image id="83" name="grape/2-01-V2-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="3085" ytl="1748" xbr="3492" ybr="2127" z_order="0" />
+    </image>
+    <image id="84" name="grape/2-02-V1-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2768" ytl="1893" xbr="3185" ybr="2244" z_order="0" />
+    </image>
+    <image id="85" name="grape/2-02-V1-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="3063" ytl="1743" xbr="3442" ybr="2116" z_order="0" />
+    </image>
+    <image id="86" name="grape/2-02-V2-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2734" ytl="1860" xbr="3202" ybr="2294" z_order="0" />
+    </image>
+    <image id="87" name="grape/2-02-V2-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="3035" ytl="1865" xbr="3375" ybr="2205" z_order="0" />
+    </image>
+    <image id="88" name="grape/2-03-V1-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2885" ytl="1854" xbr="3297" ybr="2255" z_order="0" />
+    </image>
+    <image id="89" name="grape/2-03-V1-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2924" ytl="1743" xbr="3325" ybr="2110" z_order="0" />
+    </image>
+    <image id="90" name="grape/2-03-V2-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2584" ytl="1737" xbr="3013" ybr="2200" z_order="0" />
+    </image>
+    <image id="91" name="grape/2-03-V2-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="3069" ytl="1704" xbr="3431" ybr="2049" z_order="0" />
+    </image>
+    <image id="92" name="grape/2-04-V1-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2757" ytl="1915" xbr="3202" ybr="2344" z_order="0" />
+    </image>
+    <image id="93" name="grape/2-04-V1-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="3057" ytl="2049" xbr="3492" ybr="2489" z_order="0" />
+    </image>
+    <image id="94" name="grape/2-04-V2-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2762" ytl="1882" xbr="3130" ybr="2250" z_order="0" />
+    </image>
+    <image id="95" name="grape/2-04-V2-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2896" ytl="1637" xbr="3380" ybr="2032" z_order="0" />
+    </image>
+    <image id="96" name="grape/2-05-V1-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2662" ytl="1759" xbr="3052" ybr="2094" z_order="0" />
+    </image>
+    <image id="97" name="grape/2-05-V1-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="3269" ytl="1899" xbr="3731" ybr="2333" z_order="0" />
+    </image>
+    <image id="98" name="grape/2-05-V2-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2656" ytl="1771" xbr="3046" ybr="2099" z_order="0" />
+    </image>
+    <image id="99" name="grape/2-05-V2-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2740" ytl="1943" xbr="3269" ybr="2422" z_order="0" />
+    </image>
+    <image id="100" name="grape/2-06-V1-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2871" ytl="1740" xbr="3439" ybr="2276" z_order="0" />
+    </image>
+    <image id="101" name="grape/2-06-V1-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2887" ytl="1488" xbr="3347" ybr="1858" z_order="0" />
+    </image>
+    <image id="102" name="grape/2-06-V2-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2750" ytl="1742" xbr="3133" ybr="2291" z_order="0" />
+    </image>
+    <image id="103" name="grape/2-06-V2-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2549" ytl="1804" xbr="2941" ybr="2181" z_order="0" />
+    </image>
+    <image id="104" name="grape/2-07-V1-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2800" ytl="1889" xbr="3239" ybr="2333" z_order="0" />
+    </image>
+    <image id="105" name="grape/2-07-V1-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2556" ytl="1782" xbr="2941" ybr="2166" z_order="0" />
+    </image>
+    <image id="106" name="grape/2-07-V2-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2877" ytl="1826" xbr="3394" ybr="2438" z_order="0" />
+    </image>
+    <image id="107" name="grape/2-07-V2-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2684" ytl="1849" xbr="3031" ybr="2189" z_order="0" />
+    </image>
+    <image id="108" name="grape/2-08-V1-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2689" ytl="1745" xbr="3221" ybr="2276" z_order="0" />
+    </image>
+    <image id="109" name="grape/2-08-V1-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2759" ytl="1767" xbr="3144" ybr="2136" z_order="0" />
+    </image>
+    <image id="110" name="grape/2-08-V2-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="3042" ytl="1674" xbr="3638" ybr="2306" z_order="0" />
+    </image>
+    <image id="111" name="grape/2-08-V2-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2692" ytl="1699" xbr="3054" ybr="2053" z_order="0" />
+    </image>
+    <image id="112" name="grape/2-09-V1-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2740" ytl="1832" xbr="3299" ybr="2443" z_order="0" />
+    </image>
+    <image id="113" name="grape/2-09-V1-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2474" ytl="1992" xbr="2896" ybr="2437" z_order="0" />
+    </image>
+    <image id="114" name="grape/2-09-V2-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2953" ytl="1822" xbr="3388" ybr="2238" z_order="0" />
+    </image>
+    <image id="115" name="grape/2-09-V2-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2571" ytl="1571" xbr="3061" ybr="1956" z_order="0" />
+    </image>
+    <image id="116" name="grape/2-10-V1-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2907" ytl="1644" xbr="3289" ybr="2026" z_order="0" />
+    </image>
+    <image id="117" name="grape/2-10-V1-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2210" ytl="1917" xbr="2670" ybr="2354" z_order="0" />
+    </image>
+    <image id="118" name="grape/2-10-V2-B.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2910" ytl="1729" xbr="3400" ybr="2128" z_order="0" />
+    </image>
+    <image id="119" name="grape/2-10-V2-W.png" width="6016" height="4512">
+        <box label="grape" occluded="0" xtl="2647" ytl="1932" xbr="3174" ybr="2392" z_order="0" />
+    </image>
+    <image id="120" name="jabuticaba/3-01-V1-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2885" ytl="1815" xbr="3414" ybr="2328" z_order="0" />
+    </image>
+    <image id="121" name="jabuticaba/3-01-V1-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2690" ytl="2016" xbr="3269" ybr="2595" z_order="0" />
+    </image>
+    <image id="122" name="jabuticaba/3-01-V2-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2924" ytl="1821" xbr="3453" ybr="2361" z_order="0" />
+    </image>
+    <image id="123" name="jabuticaba/3-01-V2-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2885" ytl="1960" xbr="3453" ybr="2511" z_order="0" />
+    </image>
+    <image id="124" name="jabuticaba/3-02-V1-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2918" ytl="1659" xbr="3436" ybr="2200" z_order="0" />
+    </image>
+    <image id="125" name="jabuticaba/3-02-V1-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="3030" ytl="2083" xbr="3542" ybr="2606" z_order="0" />
+    </image>
+    <image id="126" name="jabuticaba/3-02-V2-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2840" ytl="1748" xbr="3503" ybr="2394" z_order="0" />
+    </image>
+    <image id="127" name="jabuticaba/3-02-V2-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="3024" ytl="1982" xbr="3559" ybr="2500" z_order="0" />
+    </image>
+    <image id="128" name="jabuticaba/3-03-V1-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2835" ytl="1648" xbr="3481" ybr="2294" z_order="0" />
+    </image>
+    <image id="129" name="jabuticaba/3-03-V1-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2879" ytl="1915" xbr="3559" ybr="2573" z_order="0" />
+    </image>
+    <image id="130" name="jabuticaba/3-03-V2-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2935" ytl="1804" xbr="3503" ybr="2378" z_order="0" />
+    </image>
+    <image id="131" name="jabuticaba/3-03-V2-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2924" ytl="1932" xbr="3592" ybr="2573" z_order="0" />
+    </image>
+    <image id="132" name="jabuticaba/3-04-V1-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2991" ytl="1804" xbr="3559" ybr="2372" z_order="0" />
+    </image>
+    <image id="133" name="jabuticaba/3-04-V1-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2829" ytl="2133" xbr="3481" ybr="2796" z_order="0" />
+    </image>
+    <image id="134" name="jabuticaba/3-04-V2-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2768" ytl="1648" xbr="3431" ybr="2294" z_order="0" />
+    </image>
+    <image id="135" name="jabuticaba/3-04-V2-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2757" ytl="1871" xbr="3425" ybr="2528" z_order="0" />
+    </image>
+    <image id="136" name="jabuticaba/3-05-V1-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2874" ytl="1704" xbr="3525" ybr="2350" z_order="0" />
+    </image>
+    <image id="137" name="jabuticaba/3-05-V1-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2929" ytl="2032" xbr="3475" ybr="2556" z_order="0" />
+    </image>
+    <image id="138" name="jabuticaba/3-05-V2-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2779" ytl="1670" xbr="3297" ybr="2211" z_order="0" />
+    </image>
+    <image id="139" name="jabuticaba/3-05-V2-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="3018" ytl="1888" xbr="3564" ybr="2411" z_order="0" />
+    </image>
+    <image id="140" name="jabuticaba/3-06-V1-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2579" ytl="1864" xbr="3106" ybr="2392" z_order="0" />
+    </image>
+    <image id="141" name="jabuticaba/3-06-V1-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2827" ytl="2060" xbr="3422" ybr="2655" z_order="0" />
+    </image>
+    <image id="142" name="jabuticaba/3-06-V2-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2496" ytl="1767" xbr="3031" ybr="2302" z_order="0" />
+    </image>
+    <image id="143" name="jabuticaba/3-06-V2-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2624" ytl="1932" xbr="3174" ybr="2475" z_order="0" />
+    </image>
+    <image id="144" name="jabuticaba/3-07-V1-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2654" ytl="1624" xbr="3159" ybr="2151" z_order="0" />
+    </image>
+    <image id="145" name="jabuticaba/3-07-V1-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2391" ytl="2113" xbr="2911" ybr="2640" z_order="0" />
+    </image>
+    <image id="146" name="jabuticaba/3-07-V2-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2579" ytl="1767" xbr="3234" ybr="2407" z_order="0" />
+    </image>
+    <image id="147" name="jabuticaba/3-07-V2-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2489" ytl="2037" xbr="3001" ybr="2557" z_order="0" />
+    </image>
+    <image id="148" name="jabuticaba/3-08-V1-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2586" ytl="1586" xbr="3234" ybr="2241" z_order="0" />
+    </image>
+    <image id="149" name="jabuticaba/3-08-V1-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2376" ytl="1932" xbr="3054" ybr="2610" z_order="0" />
+    </image>
+    <image id="150" name="jabuticaba/3-08-V2-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2504" ytl="1722" xbr="3106" ybr="2317" z_order="0" />
+    </image>
+    <image id="151" name="jabuticaba/3-08-V2-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2466" ytl="1864" xbr="3121" ybr="2505" z_order="0" />
+    </image>
+    <image id="152" name="jabuticaba/3-09-V1-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2496" ytl="1789" xbr="3054" ybr="2354" z_order="0" />
+    </image>
+    <image id="153" name="jabuticaba/3-09-V1-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2541" ytl="2158" xbr="3212" ybr="2843" z_order="0" />
+    </image>
+    <image id="154" name="jabuticaba/3-09-V2-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2594" ytl="1692" xbr="3279" ybr="2354" z_order="0" />
+    </image>
+    <image id="155" name="jabuticaba/3-09-V2-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2534" ytl="1864" xbr="3181" ybr="2505" z_order="0" />
+    </image>
+    <image id="156" name="jabuticaba/3-10-V1-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2413" ytl="1767" xbr="3076" ybr="2422" z_order="0" />
+    </image>
+    <image id="157" name="jabuticaba/3-10-V1-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2586" ytl="2000" xbr="3121" ybr="2527" z_order="0" />
+    </image>
+    <image id="158" name="jabuticaba/3-10-V2-B.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2699" ytl="1661" xbr="3212" ybr="2196" z_order="0" />
+    </image>
+    <image id="159" name="jabuticaba/3-10-V2-W.png" width="6016" height="4512">
+        <box label="jabuticaba" occluded="0" xtl="2534" ytl="1887" xbr="3069" ybr="2414" z_order="0" />
+    </image>
+    <image id="160" name="lemon/4-01-V1-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2394" ytl="1531" xbr="3787" ybr="2935" z_order="0" />
+    </image>
+    <image id="161" name="lemon/4-01-V1-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2255" ytl="1492" xbr="3592" ybr="2829" z_order="0" />
+    </image>
+    <image id="162" name="lemon/4-01-V2-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2450" ytl="1565" xbr="3809" ybr="2924" z_order="0" />
+    </image>
+    <image id="163" name="lemon/4-01-V2-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2239" ytl="1587" xbr="3631" ybr="2935" z_order="0" />
+    </image>
+    <image id="164" name="lemon/4-02-V1-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2517" ytl="1475" xbr="3910" ybr="2896" z_order="0" />
+    </image>
+    <image id="165" name="lemon/4-02-V1-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2383" ytl="1520" xbr="3704" ybr="2790" z_order="0" />
+    </image>
+    <image id="166" name="lemon/4-02-V2-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2461" ytl="1442" xbr="3904" ybr="2712" z_order="0" />
+    </image>
+    <image id="167" name="lemon/4-02-V2-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2534" ytl="1587" xbr="3871" ybr="2952" z_order="0" />
+    </image>
+    <image id="168" name="lemon/4-03-V1-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2523" ytl="1576" xbr="3782" ybr="2868" z_order="0" />
+    </image>
+    <image id="169" name="lemon/4-03-V1-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2350" ytl="1553" xbr="3704" ybr="2890" z_order="0" />
+    </image>
+    <image id="170" name="lemon/4-03-V2-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2317" ytl="1347" xbr="3614" ybr="2757" z_order="0" />
+    </image>
+    <image id="171" name="lemon/4-03-V2-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2500" ytl="1526" xbr="3893" ybr="2957" z_order="0" />
+    </image>
+    <image id="172" name="lemon/4-04-V1-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2378" ytl="1470" xbr="3748" ybr="2896" z_order="0" />
+    </image>
+    <image id="173" name="lemon/4-04-V1-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2500" ytl="1531" xbr="3859" ybr="2807" z_order="0" />
+    </image>
+    <image id="174" name="lemon/4-04-V2-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2450" ytl="1431" xbr="3720" ybr="2807" z_order="0" />
+    </image>
+    <image id="175" name="lemon/4-04-V2-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2662" ytl="1436" xbr="3993" ybr="2835" z_order="0" />
+    </image>
+    <image id="176" name="lemon/4-05-V1-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2523" ytl="1509" xbr="3793" ybr="2907" z_order="0" />
+    </image>
+    <image id="177" name="lemon/4-05-V1-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2506" ytl="1514" xbr="3904" ybr="2740" z_order="0" />
+    </image>
+    <image id="178" name="lemon/4-05-V2-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2439" ytl="1503" xbr="3765" ybr="2773" z_order="0" />
+    </image>
+    <image id="179" name="lemon/4-05-V2-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2495" ytl="1810" xbr="3726" ybr="3063" z_order="0" />
+    </image>
+    <image id="180" name="lemon/4-06-V1-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2173" ytl="1473" xbr="3572" ybr="2911" z_order="0" />
+    </image>
+    <image id="181" name="lemon/4-06-V1-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2489" ytl="1473" xbr="3896" ybr="2888" z_order="0" />
+    </image>
+    <image id="182" name="lemon/4-06-V2-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2120" ytl="1676" xbr="3460" ybr="2971" z_order="0" />
+    </image>
+    <image id="183" name="lemon/4-06-V2-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2383" ytl="1526" xbr="3843" ybr="2948" z_order="0" />
+    </image>
+    <image id="184" name="lemon/4-07-V1-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2105" ytl="1466" xbr="3407" ybr="2851" z_order="0" />
+    </image>
+    <image id="185" name="lemon/4-07-V1-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2346" ytl="1398" xbr="3753" ybr="2753" z_order="0" />
+    </image>
+    <image id="186" name="lemon/4-07-V2-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2007" ytl="1488" xbr="3475" ybr="2760" z_order="0" />
+    </image>
+    <image id="187" name="lemon/4-07-V2-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2135" ytl="1661" xbr="3497" ybr="3054" z_order="0" />
+    </image>
+    <image id="188" name="lemon/4-08-V1-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2323" ytl="1601" xbr="3588" ybr="2888" z_order="0" />
+    </image>
+    <image id="189" name="lemon/4-08-V1-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2338" ytl="1594" xbr="3768" ybr="3016" z_order="0" />
+    </image>
+    <image id="190" name="lemon/4-08-V2-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2526" ytl="1338" xbr="3843" ybr="2775" z_order="0" />
+    </image>
+    <image id="191" name="lemon/4-08-V2-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="1977" ytl="1519" xbr="3422" ybr="3008" z_order="0" />
+    </image>
+    <image id="192" name="lemon/4-09-V1-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2150" ytl="1526" xbr="3580" ybr="3008" z_order="0" />
+    </image>
+    <image id="193" name="lemon/4-09-V1-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2105" ytl="1481" xbr="3512" ybr="2820" z_order="0" />
+    </image>
+    <image id="194" name="lemon/4-09-V2-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2383" ytl="1383" xbr="3640" ybr="2738" z_order="0" />
+    </image>
+    <image id="195" name="lemon/4-09-V2-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2060" ytl="1308" xbr="3430" ybr="2753" z_order="0" />
+    </image>
+    <image id="196" name="lemon/4-10-V1-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2308" ytl="1526" xbr="3482" ybr="2918" z_order="0" />
+    </image>
+    <image id="197" name="lemon/4-10-V1-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2022" ytl="1361" xbr="3520" ybr="2678" z_order="0" />
+    </image>
+    <image id="198" name="lemon/4-10-V2-B.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2150" ytl="1458" xbr="3475" ybr="2730" z_order="0" />
+    </image>
+    <image id="199" name="lemon/4-10-V2-W.png" width="6016" height="4512">
+        <box label="lemon" occluded="0" xtl="2331" ytl="1849" xbr="3610" ybr="3144" z_order="0" />
+    </image>
+    <image id="200" name="orange/5-01-V1-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1409" ytl="1197" xbr="3342" ybr="3192" z_order="0" />
+    </image>
+    <image id="201" name="orange/5-01-V1-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1860" ytl="1503" xbr="3743" ybr="3236" z_order="0" />
+    </image>
+    <image id="202" name="orange/5-01-V2-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2049" ytl="1013" xbr="3971" ybr="2901" z_order="0" />
+    </image>
+    <image id="203" name="orange/5-01-V2-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1993" ytl="1163" xbr="3748" ybr="2979" z_order="0" />
+    </image>
+    <image id="204" name="orange/5-02-V1-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1676" ytl="857" xbr="3598" ybr="3091" z_order="0" />
+    </image>
+    <image id="205" name="orange/5-02-V1-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1843" ytl="1247" xbr="3687" ybr="3130" z_order="0" />
+    </image>
+    <image id="206" name="orange/5-02-V2-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1626" ytl="1225" xbr="3542" ybr="3191" z_order="0" />
+    </image>
+    <image id="207" name="orange/5-02-V2-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2088" ytl="1236" xbr="3887" ybr="3035" z_order="0" />
+    </image>
+    <image id="208" name="orange/5-03-V1-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1966" ytl="1175" xbr="3815" ybr="2952" z_order="0" />
+    </image>
+    <image id="209" name="orange/5-03-V1-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2116" ytl="1136" xbr="3904" ybr="2974" z_order="0" />
+    </image>
+    <image id="210" name="orange/5-03-V2-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2049" ytl="1308" xbr="3826" ybr="3135" z_order="0" />
+    </image>
+    <image id="211" name="orange/5-03-V2-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2127" ytl="1158" xbr="3921" ybr="2985" z_order="0" />
+    </image>
+    <image id="212" name="orange/5-04-V1-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2261" ytl="980" xbr="4105" ybr="2790" z_order="0" />
+    </image>
+    <image id="213" name="orange/5-04-V1-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2049" ytl="1197" xbr="3971" ybr="2968" z_order="0" />
+    </image>
+    <image id="214" name="orange/5-04-V2-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2049" ytl="1292" xbr="3898" ybr="3080" z_order="0" />
+    </image>
+    <image id="215" name="orange/5-04-V2-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1977" ytl="1208" xbr="3865" ybr="3119" z_order="0" />
+    </image>
+    <image id="216" name="orange/5-05-V1-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1893" ytl="1136" xbr="3754" ybr="2918" z_order="0" />
+    </image>
+    <image id="217" name="orange/5-05-V1-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1921" ytl="1163" xbr="3993" ybr="3057" z_order="0" />
+    </image>
+    <image id="218" name="orange/5-05-V2-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1977" ytl="1241" xbr="3815" ybr="3013" z_order="0" />
+    </image>
+    <image id="219" name="orange/5-05-V2-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2322" ytl="1141" xbr="4333" ybr="3113" z_order="0" />
+    </image>
+    <image id="220" name="orange/5-06-V1-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2616" ytl="1067" xbr="4558" ybr="3114" z_order="0" />
+    </image>
+    <image id="221" name="orange/5-06-V1-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2346" ytl="1398" xbr="4340" ybr="3234" z_order="0" />
+    </image>
+    <image id="222" name="orange/5-06-V2-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1992" ytl="864" xbr="3971" ybr="2790" z_order="0" />
+    </image>
+    <image id="223" name="orange/5-06-V2-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2338" ytl="1082" xbr="4182" ybr="2993" z_order="0" />
+    </image>
+    <image id="224" name="orange/5-07-V1-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2413" ytl="842" xbr="4317" ybr="3054" z_order="0" />
+    </image>
+    <image id="225" name="orange/5-07-V1-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2256" ytl="1240" xbr="4106" ybr="3129" z_order="0" />
+    </image>
+    <image id="226" name="orange/5-07-V2-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2368" ytl="1203" xbr="4294" ybr="3174" z_order="0" />
+    </image>
+    <image id="227" name="orange/5-07-V2-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2158" ytl="1233" xbr="4039" ybr="3114" z_order="0" />
+    </image>
+    <image id="228" name="orange/5-08-V1-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2203" ytl="1090" xbr="4084" ybr="2888" z_order="0" />
+    </image>
+    <image id="229" name="orange/5-08-V1-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2037" ytl="1158" xbr="3858" ybr="3008" z_order="0" />
+    </image>
+    <image id="230" name="orange/5-08-V2-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2316" ytl="1240" xbr="4091" ybr="3054" z_order="0" />
+    </image>
+    <image id="231" name="orange/5-08-V2-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2022" ytl="1143" xbr="3956" ybr="3121" z_order="0" />
+    </image>
+    <image id="232" name="orange/5-09-V1-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1970" ytl="955" xbr="3828" ybr="2798" z_order="0" />
+    </image>
+    <image id="233" name="orange/5-09-V1-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1902" ytl="1128" xbr="3888" ybr="2948" z_order="0" />
+    </image>
+    <image id="234" name="orange/5-09-V2-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2180" ytl="1263" xbr="4001" ybr="3039" z_order="0" />
+    </image>
+    <image id="235" name="orange/5-09-V2-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2015" ytl="1195" xbr="3964" ybr="3174" z_order="0" />
+    </image>
+    <image id="236" name="orange/5-10-V1-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2271" ytl="1150" xbr="4212" ybr="3001" z_order="0" />
+    </image>
+    <image id="237" name="orange/5-10-V1-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1932" ytl="1143" xbr="4084" ybr="3121" z_order="0" />
+    </image>
+    <image id="238" name="orange/5-10-V2-B.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="2105" ytl="1248" xbr="3986" ybr="3039" z_order="0" />
+    </image>
+    <image id="239" name="orange/5-10-V2-W.png" width="6016" height="4512">
+        <box label="orange" occluded="0" xtl="1579" ytl="1105" xbr="3618" ybr="3121" z_order="0" />
+    </image>
+    <image id="240" name="pear/6-01-V1-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2010" ytl="1236" xbr="3732" ybr="2958" z_order="0" />
+    </image>
+    <image id="241" name="pear/6-01-V1-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1871" ytl="1019" xbr="3631" ybr="3414" z_order="0" />
+    </image>
+    <image id="242" name="pear/6-01-V2-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1943" ytl="1453" xbr="3994" ybr="3203" z_order="0" />
+    </image>
+    <image id="243" name="pear/6-01-V2-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1631" ytl="1175" xbr="3848" ybr="2868" z_order="0" />
+    </image>
+    <image id="244" name="pear/6-02-V1-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1932" ytl="1342" xbr="3721" ybr="3141" z_order="0" />
+    </image>
+    <image id="245" name="pear/6-02-V1-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1693" ytl="1236" xbr="4116" ybr="3052" z_order="0" />
+    </image>
+    <image id="246" name="pear/6-02-V2-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1704" ytl="1275" xbr="4188" ybr="3041" z_order="0" />
+    </image>
+    <image id="247" name="pear/6-02-V2-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1876" ytl="1208" xbr="4127" ybr="3052" z_order="0" />
+    </image>
+    <image id="248" name="pear/6-03-V1-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1548" ytl="1041" xbr="3732" ybr="2885" z_order="0" />
+    </image>
+    <image id="249" name="pear/6-03-V1-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2138" ytl="1247" xbr="3999" ybr="3119" z_order="0" />
+    </image>
+    <image id="250" name="pear/6-03-V2-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1754" ytl="1136" xbr="3848" ybr="3035" z_order="0" />
+    </image>
+    <image id="251" name="pear/6-03-V2-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2066" ytl="1225" xbr="4473" ybr="3258" z_order="0" />
+    </image>
+    <image id="252" name="pear/6-04-V1-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2083" ytl="1180" xbr="4718" ybr="2963" z_order="0" />
+    </image>
+    <image id="253" name="pear/6-04-V1-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2066" ytl="1420" xbr="3838" ybr="3169" z_order="0" />
+    </image>
+    <image id="254" name="pear/6-04-V2-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2094" ytl="1219" xbr="3882" ybr="3041" z_order="0" />
+    </image>
+    <image id="255" name="pear/6-04-V2-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2205" ytl="1292" xbr="4484" ybr="3114" z_order="0" />
+    </image>
+    <image id="256" name="pear/6-05-V1-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2322" ytl="1169" xbr="4239" ybr="3297" z_order="0" />
+    </image>
+    <image id="257" name="pear/6-05-V1-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2378" ytl="1186" xbr="4127" ybr="2891" z_order="0" />
+    </image>
+    <image id="258" name="pear/6-05-V2-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2021" ytl="1336" xbr="4105" ybr="3180" z_order="0" />
+    </image>
+    <image id="259" name="pear/6-05-V2-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2116" ytl="1085" xbr="4122" ybr="2835" z_order="0" />
+    </image>
+    <image id="260" name="pear/6-06-V1-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2361" ytl="1188" xbr="4121" ybr="2971" z_order="0" />
+    </image>
+    <image id="261" name="pear/6-06-V1-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2391" ytl="1007" xbr="4227" ybr="3557" z_order="0" />
+    </image>
+    <image id="262" name="pear/6-06-V2-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1974" ytl="1473" xbr="4061" ybr="3189" z_order="0" />
+    </image>
+    <image id="263" name="pear/6-06-V2-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2143" ytl="1218" xbr="4415" ybr="2956" z_order="0" />
+    </image>
+    <image id="264" name="pear/6-07-V1-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2316" ytl="1383" xbr="4152" ybr="3227" z_order="0" />
+    </image>
+    <image id="265" name="pear/6-07-V1-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1774" ytl="1218" xbr="4257" ybr="3061" z_order="0" />
+    </image>
+    <image id="266" name="pear/6-07-V2-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1804" ytl="1278" xbr="4362" ybr="3091" z_order="0" />
+    </image>
+    <image id="267" name="pear/6-07-V2-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1872" ytl="1210" xbr="4294" ybr="3166" z_order="0" />
+    </image>
+    <image id="268" name="pear/6-08-V1-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2308" ytl="1112" xbr="4541" ybr="2948" z_order="0" />
+    </image>
+    <image id="269" name="pear/6-08-V1-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2030" ytl="1218" xbr="4009" ybr="3189" z_order="0" />
+    </image>
+    <image id="270" name="pear/6-08-V2-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2150" ytl="1128" xbr="4249" ybr="3069" z_order="0" />
+    </image>
+    <image id="271" name="pear/6-08-V2-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1346" ytl="1203" xbr="3828" ybr="3309" z_order="0" />
+    </image>
+    <image id="272" name="pear/6-09-V1-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1068" ytl="1188" xbr="3956" ybr="3091" z_order="0" />
+    </image>
+    <image id="273" name="pear/6-09-V1-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2278" ytl="1428" xbr="4076" ybr="3219" z_order="0" />
+    </image>
+    <image id="274" name="pear/6-09-V2-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="2173" ytl="880" xbr="4061" ybr="3024" z_order="0" />
+    </image>
+    <image id="275" name="pear/6-09-V2-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1413" ytl="1263" xbr="3738" ybr="3106" z_order="0" />
+    </image>
+    <image id="276" name="pear/6-10-V1-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1797" ytl="1150" xbr="3685" ybr="3249" z_order="0" />
+    </image>
+    <image id="277" name="pear/6-10-V1-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1804" ytl="1165" xbr="3640" ybr="2956" z_order="0" />
+    </image>
+    <image id="278" name="pear/6-10-V2-B.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1857" ytl="1368" xbr="3896" ybr="3189" z_order="0" />
+    </image>
+    <image id="279" name="pear/6-10-V2-W.png" width="6016" height="4512">
+        <box label="pear" occluded="0" xtl="1842" ytl="1128" xbr="3919" ybr="2888" z_order="0" />
+    </image>
+    <image id="280" name="strawberry/7-01-V1-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2489" ytl="1648" xbr="3749" ybr="2646" z_order="0" />
+    </image>
+    <image id="281" name="strawberry/7-01-V1-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2623" ytl="1492" xbr="3637" ybr="2417" z_order="0" />
+    </image>
+    <image id="282" name="strawberry/7-01-V2-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2489" ytl="1843" xbr="3760" ybr="2757" z_order="0" />
+    </image>
+    <image id="283" name="strawberry/7-01-V2-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2584" ytl="1414" xbr="3492" ybr="2540" z_order="0" />
+    </image>
+    <image id="284" name="strawberry/7-02-V1-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2544" ytl="1627" xbr="3444" ybr="2781" z_order="0" />
+    </image>
+    <image id="285" name="strawberry/7-02-V1-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2590" ytl="1292" xbr="3637" ybr="2459" z_order="0" />
+    </image>
+    <image id="286" name="strawberry/7-02-V2-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2644" ytl="1634" xbr="3621" ybr="2720" z_order="0" />
+    </image>
+    <image id="287" name="strawberry/7-02-V2-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2341" ytl="1660" xbr="3422" ybr="2727" z_order="0" />
+    </image>
+    <image id="288" name="strawberry/7-03-V1-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2725" ytl="1511" xbr="3721" ybr="2749" z_order="0" />
+    </image>
+    <image id="289" name="strawberry/7-03-V1-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2457" ytl="1328" xbr="3295" ybr="2411" z_order="0" />
+    </image>
+    <image id="290" name="strawberry/7-03-V2-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2770" ytl="1753" xbr="4024" ybr="2656" z_order="0" />
+    </image>
+    <image id="291" name="strawberry/7-03-V2-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2628" ytl="1721" xbr="3353" ybr="2662" z_order="0" />
+    </image>
+    <image id="292" name="strawberry/7-04-V1-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2847" ytl="1837" xbr="3773" ybr="2614" z_order="0" />
+    </image>
+    <image id="293" name="strawberry/7-04-V1-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2651" ytl="1724" xbr="3798" ybr="2685" z_order="0" />
+    </image>
+    <image id="294" name="strawberry/7-04-V2-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2860" ytl="1789" xbr="3908" ybr="2546" z_order="0" />
+    </image>
+    <image id="295" name="strawberry/7-04-V2-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2409" ytl="1598" xbr="3612" ybr="2659" z_order="0" />
+    </image>
+    <image id="296" name="strawberry/7-05-V1-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2515" ytl="1698" xbr="3637" ybr="2507" z_order="0" />
+    </image>
+    <image id="297" name="strawberry/7-05-V1-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2570" ytl="1921" xbr="3583" ybr="2894" z_order="0" />
+    </image>
+    <image id="298" name="strawberry/7-05-V2-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2657" ytl="1685" xbr="3602" ybr="2698" z_order="0" />
+    </image>
+    <image id="299" name="strawberry/7-05-V2-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2515" ytl="1676" xbr="3538" ybr="2717" z_order="0" />
+    </image>
+    <image id="300" name="strawberry/7-06-V1-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2225" ytl="1556" xbr="3527" ybr="2595" z_order="0" />
+    </image>
+    <image id="301" name="strawberry/7-06-V1-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2331" ytl="1362" xbr="3377" ybr="2354" z_order="0" />
+    </image>
+    <image id="302" name="strawberry/7-06-V2-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2293" ytl="1902" xbr="3535" ybr="2798" z_order="0" />
+    </image>
+    <image id="303" name="strawberry/7-06-V2-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2526" ytl="1436" xbr="3452" ybr="2587" z_order="0" />
+    </image>
+    <image id="304" name="strawberry/7-07-V1-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2632" ytl="1615" xbr="3565" ybr="2888" z_order="0" />
+    </image>
+    <image id="305" name="strawberry/7-07-V1-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2383" ytl="1308" xbr="3437" ybr="2475" z_order="0" />
+    </image>
+    <image id="306" name="strawberry/7-07-V2-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2376" ytl="1583" xbr="3317" ybr="2738" z_order="0" />
+    </image>
+    <image id="307" name="strawberry/7-07-V2-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2609" ytl="1699" xbr="3798" ybr="2823" z_order="0" />
+    </image>
+    <image id="308" name="strawberry/7-08-V1-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2338" ytl="1526" xbr="3377" ybr="2820" z_order="0" />
+    </image>
+    <image id="309" name="strawberry/7-08-V1-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2774" ytl="1221" xbr="3663" ybr="2384" z_order="0" />
+    </image>
+    <image id="310" name="strawberry/7-08-V2-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2015" ytl="1767" xbr="3212" ybr="2580" z_order="0" />
+    </image>
+    <image id="311" name="strawberry/7-08-V2-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2594" ytl="1676" xbr="3339" ybr="2663" z_order="0" />
+    </image>
+    <image id="312" name="strawberry/7-09-V1-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2256" ytl="1767" xbr="3227" ybr="2565" z_order="0" />
+    </image>
+    <image id="313" name="strawberry/7-09-V1-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2286" ytl="1752" xbr="3452" ybr="2738" z_order="0" />
+    </image>
+    <image id="314" name="strawberry/7-09-V2-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2083" ytl="1669" xbr="3174" ybr="2422" z_order="0" />
+    </image>
+    <image id="315" name="strawberry/7-09-V2-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2353" ytl="1409" xbr="3565" ybr="2617" z_order="0" />
+    </image>
+    <image id="316" name="strawberry/7-10-V1-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2316" ytl="1676" xbr="3452" ybr="2505" z_order="0" />
+    </image>
+    <image id="317" name="strawberry/7-10-V1-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2504" ytl="1849" xbr="3542" ybr="2888" z_order="0" />
+    </image>
+    <image id="318" name="strawberry/7-10-V2-B.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2376" ytl="1692" xbr="3317" ybr="2670" z_order="0" />
+    </image>
+    <image id="319" name="strawberry/7-10-V2-W.png" width="6016" height="4512">
+        <box label="strawberry" occluded="0" xtl="2383" ytl="1609" xbr="3445" ybr="2685" z_order="0" />
+    </image>
+    <image id="320" name="tangerine/8-01-V1-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2151" ytl="1295" xbr="3905" ybr="3068" z_order="0" />
+    </image>
+    <image id="321" name="tangerine/8-01-V1-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2135" ytl="1376" xbr="3960" ybr="3178" z_order="0" />
+    </image>
+    <image id="322" name="tangerine/8-01-V2-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2071" ytl="1486" xbr="3902" ybr="2923" z_order="0" />
+    </image>
+    <image id="323" name="tangerine/8-01-V2-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2083" ytl="1224" xbr="3937" ybr="3059" z_order="0" />
+    </image>
+    <image id="324" name="tangerine/8-02-V1-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="1948" ytl="1331" xbr="3805" ybr="3178" z_order="0" />
+    </image>
+    <image id="325" name="tangerine/8-02-V1-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2100" ytl="1347" xbr="3924" ybr="3126" z_order="0" />
+    </image>
+    <image id="326" name="tangerine/8-02-V2-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2196" ytl="1489" xbr="4076" ybr="3113" z_order="0" />
+    </image>
+    <image id="327" name="tangerine/8-02-V2-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2100" ytl="1402" xbr="3927" ybr="3226" z_order="0" />
+    </image>
+    <image id="328" name="tangerine/8-03-V1-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2367" ytl="1366" xbr="4192" ybr="3175" z_order="0" />
+    </image>
+    <image id="329" name="tangerine/8-03-V1-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2045" ytl="1344" xbr="3872" ybr="3065" z_order="0" />
+    </image>
+    <image id="330" name="tangerine/8-03-V2-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2348" ytl="1331" xbr="4202" ybr="3152" z_order="0" />
+    </image>
+    <image id="331" name="tangerine/8-03-V2-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2502" ytl="1469" xbr="4389" ybr="3230" z_order="0" />
+    </image>
+    <image id="332" name="tangerine/8-04-V1-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2022" ytl="1154" xbr="3915" ybr="2636" z_order="0" />
+    </image>
+    <image id="333" name="tangerine/8-04-V1-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="1993" ytl="1353" xbr="3799" ybr="3217" z_order="0" />
+    </image>
+    <image id="334" name="tangerine/8-04-V2-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2032" ytl="1208" xbr="3837" ybr="3046" z_order="0" />
+    </image>
+    <image id="335" name="tangerine/8-04-V2-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2071" ytl="1308" xbr="3931" ybr="3159" z_order="0" />
+    </image>
+    <image id="336" name="tangerine/8-05-V1-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2054" ytl="1279" xbr="3860" ybr="3133" z_order="0" />
+    </image>
+    <image id="337" name="tangerine/8-05-V1-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2093" ytl="1234" xbr="3863" ybr="3014" z_order="0" />
+    </image>
+    <image id="338" name="tangerine/8-05-V2-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2032" ytl="1585" xbr="3944" ybr="3097" z_order="0" />
+    </image>
+    <image id="339" name="tangerine/8-05-V2-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="1990" ytl="1321" xbr="3776" ybr="3052" z_order="0" />
+    </image>
+    <image id="340" name="tangerine/8-06-V1-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2030" ytl="1165" xbr="3851" ybr="3008" z_order="0" />
+    </image>
+    <image id="341" name="tangerine/8-06-V1-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2060" ytl="1368" xbr="3964" ybr="3257" z_order="0" />
+    </image>
+    <image id="342" name="tangerine/8-06-V2-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2022" ytl="1519" xbr="3896" ybr="2963" z_order="0" />
+    </image>
+    <image id="343" name="tangerine/8-06-V2-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="1947" ytl="1150" xbr="3911" ybr="3091" z_order="0" />
+    </image>
+    <image id="344" name="tangerine/8-07-V1-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2316" ytl="1346" xbr="4197" ybr="3234" z_order="0" />
+    </image>
+    <image id="345" name="tangerine/8-07-V1-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2060" ytl="1300" xbr="3918" ybr="3106" z_order="0" />
+    </image>
+    <image id="346" name="tangerine/8-07-V2-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="1910" ytl="1338" xbr="3933" ybr="3099" z_order="0" />
+    </image>
+    <image id="347" name="tangerine/8-07-V2-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="1910" ytl="1398" xbr="3896" ybr="3377" z_order="0" />
+    </image>
+    <image id="348" name="tangerine/8-08-V1-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="1692" ytl="1308" xbr="3633" ybr="3234" z_order="0" />
+    </image>
+    <image id="349" name="tangerine/8-08-V1-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2045" ytl="1278" xbr="3956" ybr="3091" z_order="0" />
+    </image>
+    <image id="350" name="tangerine/8-08-V2-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="1759" ytl="1338" xbr="3610" ybr="3174" z_order="0" />
+    </image>
+    <image id="351" name="tangerine/8-08-V2-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="1639" ytl="1436" xbr="3565" ybr="3242" z_order="0" />
+    </image>
+    <image id="352" name="tangerine/8-09-V1-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2060" ytl="1173" xbr="4046" ybr="2738" z_order="0" />
+    </image>
+    <image id="353" name="tangerine/8-09-V1-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2173" ytl="1346" xbr="4054" ybr="3287" z_order="0" />
+    </image>
+    <image id="354" name="tangerine/8-09-V2-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2263" ytl="1240" xbr="4076" ybr="3091" z_order="0" />
+    </image>
+    <image id="355" name="tangerine/8-09-V2-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="1970" ytl="1293" xbr="3964" ybr="3287" z_order="0" />
+    </image>
+    <image id="356" name="tangerine/8-10-V1-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2173" ytl="1316" xbr="3994" ybr="3189" z_order="0" />
+    </image>
+    <image id="357" name="tangerine/8-10-V1-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2225" ytl="1195" xbr="4009" ybr="2993" z_order="0" />
+    </image>
+    <image id="358" name="tangerine/8-10-V2-B.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="1970" ytl="1579" xbr="3971" ybr="3166" z_order="0" />
+    </image>
+    <image id="359" name="tangerine/8-10-V2-W.png" width="6016" height="4512">
+        <box label="tangerine" occluded="0" xtl="2195" ytl="1240" xbr="4031" ybr="3039" z_order="0" />
+    </image>
+    <image id="360" name="tomato/9-01-V1-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2235" ytl="1134" xbr="3999" ybr="3030" z_order="0" />
+    </image>
+    <image id="361" name="tomato/9-01-V1-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2212" ytl="1160" xbr="4108" ybr="3104" z_order="0" />
+    </image>
+    <image id="362" name="tomato/9-01-V2-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2064" ytl="1157" xbr="3928" ybr="2888" z_order="0" />
+    </image>
+    <image id="363" name="tomato/9-01-V2-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2003" ytl="1373" xbr="3837" ybr="3188" z_order="0" />
+    </image>
+    <image id="364" name="tomato/9-02-V1-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2345" ytl="1183" xbr="4202" ybr="3126" z_order="0" />
+    </image>
+    <image id="365" name="tomato/9-02-V1-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2100" ytl="1466" xbr="4030" ybr="3423" z_order="0" />
+    </image>
+    <image id="366" name="tomato/9-02-V2-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1884" ytl="1289" xbr="3779" ybr="2897" z_order="0" />
+    </image>
+    <image id="367" name="tomato/9-02-V2-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1922" ytl="1389" xbr="3889" ybr="3210" z_order="0" />
+    </image>
+    <image id="368" name="tomato/9-03-V1-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2383" ytl="1144" xbr="4292" ybr="3136" z_order="0" />
+    </image>
+    <image id="369" name="tomato/9-03-V1-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2193" ytl="1402" xbr="4018" ybr="3104" z_order="0" />
+    </image>
+    <image id="370" name="tomato/9-03-V2-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1993" ytl="1234" xbr="3979" ybr="2904" z_order="0" />
+    </image>
+    <image id="371" name="tomato/9-03-V2-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1906" ytl="1663" xbr="3831" ybr="3423" z_order="0" />
+    </image>
+    <image id="372" name="tomato/9-04-V1-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2232" ytl="1221" xbr="4053" ybr="3094" z_order="0" />
+    </image>
+    <image id="373" name="tomato/9-04-V1-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2132" ytl="1279" xbr="3995" ybr="3126" z_order="0" />
+    </image>
+    <image id="374" name="tomato/9-04-V2-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2303" ytl="1221" xbr="4211" ybr="3023" z_order="0" />
+    </image>
+    <image id="375" name="tomato/9-04-V2-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2100" ytl="1360" xbr="3879" ybr="3139" z_order="0" />
+    </image>
+    <image id="376" name="tomato/9-05-V1-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2393" ytl="1411" xbr="4208" ybr="3230" z_order="0" />
+    </image>
+    <image id="377" name="tomato/9-05-V1-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2261" ytl="1363" xbr="4108" ybr="3329" z_order="0" />
+    </image>
+    <image id="378" name="tomato/9-05-V2-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2245" ytl="1173" xbr="4034" ybr="2943" z_order="0" />
+    </image>
+    <image id="379" name="tomato/9-05-V2-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2125" ytl="1305" xbr="4031" ybr="3130" z_order="0" />
+    </image>
+    <image id="380" name="tomato/9-06-V1-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2090" ytl="1158" xbr="3851" ybr="3069" z_order="0" />
+    </image>
+    <image id="381" name="tomato/9-06-V1-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1955" ytl="1037" xbr="3933" ybr="3054" z_order="0" />
+    </image>
+    <image id="382" name="tomato/9-06-V2-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2030" ytl="1135" xbr="3903" ybr="2873" z_order="0" />
+    </image>
+    <image id="383" name="tomato/9-06-V2-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2188" ytl="1376" xbr="4106" ybr="3287" z_order="0" />
+    </image>
+    <image id="384" name="tomato/9-07-V1-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1842" ytl="1188" xbr="3768" ybr="3204" z_order="0" />
+    </image>
+    <image id="385" name="tomato/9-07-V1-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1819" ytl="1504" xbr="3866" ybr="3580" z_order="0" />
+    </image>
+    <image id="386" name="tomato/9-07-V2-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2316" ytl="1285" xbr="4234" ybr="2911" z_order="0" />
+    </image>
+    <image id="387" name="tomato/9-07-V2-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2210" ytl="1338" xbr="4234" ybr="3212" z_order="0" />
+    </image>
+    <image id="388" name="tomato/9-08-V1-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1759" ytl="1052" xbr="3700" ybr="3091" z_order="0" />
+    </image>
+    <image id="389" name="tomato/9-08-V1-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1947" ytl="1376" xbr="3783" ybr="3069" z_order="0" />
+    </image>
+    <image id="390" name="tomato/9-08-V2-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2052" ytl="1225" xbr="4121" ybr="2933" z_order="0" />
+    </image>
+    <image id="391" name="tomato/9-08-V2-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2052" ytl="1609" xbr="4076" ybr="3482" z_order="0" />
+    </image>
+    <image id="392" name="tomato/9-09-V1-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2045" ytl="1203" xbr="3888" ybr="3099" z_order="0" />
+    </image>
+    <image id="393" name="tomato/9-09-V1-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2015" ytl="1278" xbr="3964" ybr="3196" z_order="0" />
+    </image>
+    <image id="394" name="tomato/9-09-V2-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1759" ytl="1248" xbr="3648" ybr="3054" z_order="0" />
+    </image>
+    <image id="395" name="tomato/9-09-V2-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1985" ytl="1361" xbr="3896" ybr="3287" z_order="0" />
+    </image>
+    <image id="396" name="tomato/9-10-V1-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1804" ytl="1428" xbr="3700" ybr="3324" z_order="0" />
+    </image>
+    <image id="397" name="tomato/9-10-V1-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1902" ytl="1353" xbr="3843" ybr="3445" z_order="0" />
+    </image>
+    <image id="398" name="tomato/9-10-V2-B.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="2060" ytl="1067" xbr="3858" ybr="2866" z_order="0" />
+    </image>
+    <image id="399" name="tomato/9-10-V2-W.png" width="6016" height="4512">
+        <box label="tomato" occluded="0" xtl="1880" ytl="1270" xbr="3843" ybr="3144" z_order="0" />
+    </image>
+</annotations>
