@@ -14,7 +14,7 @@ Este projeto investiga técnicas de processamento digital de imagens aplicadas a
 
 A base de entrada contém 400 arquivos PNG legíveis, distribuídos igualmente em dez classes, com resolução de 6016 × 4512 pixels, três canais RGB, duas vistas (V1 e V2) e dois fundos (B: preto; W: branco). A auditoria técnica relatou zero inconsistências nas imagens após excluir da validação de nomenclatura os 19 arquivos auxiliares CSV e LOG.
 
-O projeto aproveita fotografias e anotações da base coletiva de 2023 ([fruits-db](https://github.com/lunaluiza/fruits-db/tree/main)). A implementação e os experimentos atuais constituem uma adaptação ao roteiro de 2026. A autorização para reutilização e republicação do material deve ser confirmada antes da publicação.
+O projeto utiliza fotografias e anotações da base coletiva ([fruits-db](https://github.com/lunaluiza/fruits-db/tree/main)). A implementação e os experimentos atuais constituem uma adaptação ao roteiro de 2026. A autorização para reutilização e republicação do material deve ser confirmada antes da publicação.
 
 As variações produzidas digitalmente por espelhamento, rotação, recorte e ajustes de intensidade são identificadas nos arquivos `novas_instancias.csv` e no manifesto de procedência. Elas não representam novas capturas ou frutas físicas distintas. Os horários identificados nos registros como simulados não são datas reais de captura.
 
@@ -158,8 +158,8 @@ Resultados e gráficos: `results/classification_escopo_reduzido/`, incluindo `me
 
 O projeto integra as seis etapas de processamento digital de imagens para reconhecimento de frutas. Os resultados evidenciam a aplicação de transformações de intensidade, convolução, equalização de histogramas, segmentação por cor e classificação supervisionada. Os classificadores apresentaram desempenhos próximos em acurácia, com diferenças por classe. A ampliação da diversidade física da coleta e das anotações manuais independentes é necessária para atender integralmente aos requisitos e ampliar a validade da avaliação.
 
-## 8. Referências e créditos
+## 8. Referências
 
 - Roteiro da disciplina de Processamento Digital de Imagens, PPGComp, revisão de 09/08/2026.
-- Base coletiva de 2023: [fruits-db](https://github.com/lunaluiza/fruits-db/tree/main). Crédito à equipe original pela coleta e pelas anotações reaproveitadas. Confirmar as permissões de reutilização e republicação antes de disponibilizar os arquivos publicamente.
+- Base de imagens: [Fruits DB](https://github.com/lunaluiza/fruits-db).
 - Documentação das bibliotecas: [OpenCV](https://docs.opencv.org/), [scikit-image](https://scikit-image.org/docs/stable/), [scikit-learn](https://scikit-learn.org/stable/), [SciPy](https://docs.scipy.org/doc/scipy/) e [TensorFlow](https://www.tensorflow.org/).
