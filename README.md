@@ -14,7 +14,7 @@ Este projeto investiga técnicas de processamento digital de imagens aplicadas a
 
 A base de entrada contém 400 arquivos PNG legíveis, distribuídos igualmente em dez classes, com resolução de 6016 × 4512 pixels, três canais RGB, duas vistas (V1 e V2) e dois fundos (B: preto; W: branco). A auditoria técnica relatou zero inconsistências nas imagens após excluir da validação de nomenclatura os 19 arquivos auxiliares CSV e LOG.
 
-O projeto utiliza fotografias e anotações da base coletiva ([fruits-db](https://github.com/lunaluiza/fruits-db/tree/main)). A implementação e os experimentos atuais constituem uma adaptação ao roteiro de 2026. A autorização para reutilização e republicação do material deve ser confirmada antes da publicação.
+A implementação e os experimentos atuais constituem uma adaptação ao roteiro de 2026. A autorização para reutilização e republicação do material deve ser confirmada antes da publicação.
 
 As variações produzidas digitalmente por espelhamento, rotação, recorte e ajustes de intensidade são identificadas nos arquivos `novas_instancias.csv` e no manifesto de procedência. Elas não representam novas capturas ou frutas físicas distintas. Os horários identificados nos registros como simulados não são datas reais de captura.
 
